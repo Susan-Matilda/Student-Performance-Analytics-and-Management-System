@@ -10,7 +10,7 @@ st.set_page_config(page_title="Student Performance Analytics", layout="wide")
 
 st.title("STUDENT PERFORMANCE ANALYTICS AND MANAGEMENT SYSTEM")
 
-df = pd.read_csv("C:/Users/SUSAN/OneDrive/Desktop/2MCA/Python/Python_practice/Student_Dashboard/StudentPerformanceFactors.csv")
+df = pd.read_csv("StudentPerformanceFactors.csv")
 
 st.header("1. Dataset Analysis")
 
@@ -126,7 +126,7 @@ if not filtered_df.empty:
             gender_scores.values,
             label="Average Exam Score",
             edgecolor="black",
-            color=["#8afbff", "#ffbf87", "#2ca02c", "#d62728"][:len(gender_scores)]
+            color=["#8afbff", "#ffbf87"][:len(gender_scores)]
         )
 
         ax.set_xlabel("Gender")
@@ -150,7 +150,7 @@ if not filtered_df.empty:
             autopct="%1.1f%%",
             startangle=90,
             pctdistance=0.7,
-            colors=["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728"][:len(category_counts)]
+            colors=["#7cff82", "#ffa95e", "#ff5874", "#6D8A0E"][:len(category_counts)]
         )
 
         ax.legend(
